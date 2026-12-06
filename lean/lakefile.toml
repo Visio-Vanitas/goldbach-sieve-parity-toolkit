@@ -1,0 +1,37 @@
+name = "GoldbachSieveParityToolkit"
+version = "0.1.0"
+keywords = ["math", "number-theory", "analytic-number-theory", "goldbach", "chen-sieve", "chowla", "lean4"]
+defaultTargets = ["Toolkit"]
+allowNonModules = true
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+maxHeartbeats = 4000000
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "SieveParity"
+
+[[lean_lib]]
+name = "GoldbachChowla"
+allowNonModules = true
+
+[[lean_lib]]
+name = "GoldbachChowlaUpstream"
+allowNonModules = true
+
+[[lean_lib]]
+name = "ZArith"
+
+[[lean_lib]]
+name = "Toolkit"
+
+[[lean_lib]]
+name = "AxiomsAudit"

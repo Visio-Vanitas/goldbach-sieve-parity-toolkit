@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+lean/.lake/
+verification/bin/
+verification/pkg2_zarith_k/bin/
+verification/*.log
+verification/.lean_console.log
+verification/.runner_console.log
