@@ -4,3 +4,4 @@ import SieveParity.SmoothMovingHeckeShift
 import SieveParity.DPlusSevenTwelfths
 import SieveParity.ZeroZ0ChenWeightedLiouville
 import SieveParity.WeightedSieveDualsAndRoughChowla
+import SieveParity.AutomorphicInterfaces

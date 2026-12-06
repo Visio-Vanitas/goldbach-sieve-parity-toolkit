@@ -20,6 +20,12 @@ set_option Elab.async false
 #print axioms SieveParity.ZeroZ0ChenWeightedLiouville.nonneg_smooth_weight_theta_two_thirds_obstruction
 #print axioms SieveParity.WeightedSieveDualsAndRoughChowla.weighted_sieve_4P1_inequality
 #print axioms SieveParity.WeightedSieveDualsAndRoughChowla.weighted_sieve_6P1_sharp_dual
+#print axioms SieveParity.AutomorphicInterfaces.kloostermanSum_comm
+#print axioms SieveParity.AutomorphicInterfaces.kloostermanSum_norm_le_totient
+#print axioms SieveParity.AutomorphicInterfaces.case1_fourth_moment_of_automorphic_inputs
+#print axioms SieveParity.AutomorphicInterfaces.case2_fourth_moment_of_automorphic_inputs
+#print axioms SieveParity.AutomorphicInterfaces.smooth_moving_four_records_of_automorphic_inputs
+#print axioms SieveParity.AutomorphicInterfaces.weil_beats_totient_for_prime_ge_seven
 
 -- Headline Package-2 theorems (ZArith)
 #print axioms ZArith.prime_rough_reflected_chowla_of_grh

@@ -8,7 +8,7 @@ A self-contained, reproducible Lean 4 + zero-dependency Python/C++20 research to
 >
 > Every theorem and certificate in this repository is standalone and verified strictly within its stated hypotheses. **Net distance advanced toward Strong Goldbach (`1+1`) is `0`**: the parity barrier remains open, and this repository does **not** claim a proof of Strong Goldbach.
 >
-> All `48` Lean 4 modules compile with `--wfail` (`18,346` Lake jobs, zero warnings), `autoImplicit false`, `relaxedAutoImplicit false`, zero `sorry`, zero `admit`, zero `native_decide`, zero `Float`, and zero custom `axiom` declarations. Every one of the **`6,608` local theorem declarations** across `SieveParity`, `ZArith`, and `GoldbachChowla*` passes an automated `#print axioms` gate (`lean/AxiomsAudit.lean`) restricting dependencies strictly to `[propext, Classical.choice, Quot.sound]`, and all **`14/14`** Python/C++20 verification programs pass. Classical analytic inputs not proved from scratch in Lean (such as Kuznetsov/Weil spectral bounds, Assing–Blomer–Li / Lichtman dispersion estimates, or `DirichletGRH : Prop` matching `DirichletLNonvanishingRightOfHalf`) are exposed transparently as explicit hypotheses or typed structures.
+> All `49` Lean 4 modules compile with `--wfail` (`18,350` Lake jobs, zero warnings), `autoImplicit false`, `relaxedAutoImplicit false`, zero `sorry`, zero `admit`, zero `native_decide`, zero `Float`, and zero custom `axiom` declarations. Every one of the **`6,645` local theorem declarations** across `SieveParity`, `ZArith`, and `GoldbachChowla*` passes an automated `#print axioms` gate (`lean/AxiomsAudit.lean`) restricting dependencies strictly to `[propext, Classical.choice, Quot.sound]`, and all **`14/14`** Python/C++20 verification programs pass. Classical analytic inputs not proved from scratch in Lean (such as Kuznetsov/Weil spectral bounds, Assing–Blomer–Li / Lichtman dispersion estimates, or `DirichletGRH : Prop` matching `DirichletLNonvanishingRightOfHalf`) are exposed transparently as explicit hypotheses or typed structures (see `lean/SieveParity/AutomorphicInterfaces.lean` and `lean/ZArith/`).
 
 ---
 
@@ -24,14 +24,15 @@ goldbach-sieve-parity-toolkit/
 │   ├── lake-manifest.json                          # Pinned Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
 │   ├── Toolkit.lean                                # Master root importing SieveParity + ZArith
 │   ├── AxiomsAudit.lean                            # Programmatic standard-axiom TCB audit over all local theorems
-│   ├── SieveParity.lean                            # Part I root library (6 modules)
+│   ├── SieveParity.lean                            # Part I root library (7 modules)
 │   ├── SieveParity/
 │   │   ├── AlgebraicIdentities.lean                # Liouville parity helpers, CRT/Cramer & mimic identities
 │   │   ├── UniversalDivisorHeckeSquaring.lean      # 5-line universal divisor Hecke-squaring fourth moment
 │   │   ├── SmoothMovingHeckeShift.lean             # Smooth-moving dispersion polytopes (107/189, 3092/5409, 139/228)
 │   │   ├── DPlusSevenTwelfths.lean                 # Arbitrary-length D^+(7/12) theorem & sharp 6-prime obstruction
 │   │   ├── ZeroZ0ChenWeightedLiouville.lean        # Zero-z0 signed Chen sieve W~_Chen & nonneg theta*=2/3 wall
-│   │   └── WeightedSieveDualsAndRoughChowla.lean   # Sharp 4P1 & zero-slack 6P1 duals + rough Ramare absorption
+│   │   ├── WeightedSieveDualsAndRoughChowla.lean   # Sharp 4P1 & zero-slack 6P1 duals + rough Ramare absorption
+│   │   └── AutomorphicInterfaces.lean              # Kloosterman sums, parameterized spectral interfaces & end-to-end bridges
 │   ├── ZArith.lean                                 # Part II root library (40 modules incl. GoldbachChowla*)
 │   ├── ZArith/                                     # Single-fixed-H bilinear Chowla & Titchmarsh/Ford reductions
 │   ├── GoldbachChowla/                             # Reflected Type-II bilinear bridge modules
@@ -160,7 +161,7 @@ cd ..
 ./verification/build_lean.sh
 ```
 
-`build_lean.sh` builds all `48` local Lean modules in topological dependency order with `--wfail`, compiles `Toolkit` and `AxiomsAudit`, and verifies that every local theorem declaration across `SieveParity`, `ZArith`, and `GoldbachChowla*` depends strictly on `[propext, Classical.choice, Quot.sound]`.
+`build_lean.sh` builds all `49` local Lean modules in topological dependency order with `--wfail`, compiles `Toolkit` and `AxiomsAudit`, and verifies that every local theorem declaration across `SieveParity`, `ZArith`, and `GoldbachChowla*` depends strictly on `[propext, Classical.choice, Quot.sound]`.
 
 ### 2. All 14 Python & C++20 Verification Suites
 
